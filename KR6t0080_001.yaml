@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6t0080/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 新學行要抄總目六念法第一衣鉢法第二説淨法第三時食法第四説戒法第五與欲法第六安居法第七自恣法第八出家法第九化俗法第十
+  hash: sha256:2da4f8ca24347f44ab3b7cbe8978447da0649e6bf225923152c82a21d3b46c06
+  markers:
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6t0080_T_001-0779b22.h.1, level: 2, head_text: 新學行要抄}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6t0080_T_001-0779b22.h.1}
+metadata:
+  title: 新學菩薩行要抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0080.xml
+hash: sha256:a578809122278020753a5775a35e131795f8c9b1431d236a6b3175d2a4dc1469
